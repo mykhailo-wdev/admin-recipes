@@ -64,7 +64,7 @@
                             <AppButton 
                                 circle 
                                 icon="Delete" 
-                                @click="removeIngredient" 
+                                @click="() => removeIngredient(index)" 
                             />
                         </div>
                     </div>
